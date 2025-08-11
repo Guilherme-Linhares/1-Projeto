@@ -1,0 +1,17 @@
+{
+    "1": {
+        "t\u00edtulo": "Artigo P",
+        "data_publicacao": "16/05/2019",
+        "consultas": "1111"
+    },
+    "5": {
+        "t\u00edtulo": "Artigo R",
+        "data_publicacao": "12/10/2009",
+        "consultas": "10298"
+    },
+    "6": {
+        "t\u00edtulo": "Artigo E",
+        "data_publicacao": "12/10/2001",
+        "consultas": "21213"
+    }
+}
